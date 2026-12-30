@@ -1,5 +1,5 @@
 *{box-sizing:border-box;margin:0;padding:0}html,body{height:100%}
-body{background:#fff;color:#1a1a1a;font-family:'Zen Kaku Gothic Antique','Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans CJK JP',sans-serif;font-weight:500;letter-spacing:.03em;overflow:hidden}
+body{background:#fff;color:#1a1a1a;font-family:'Zen Kaku Gothic New','Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans CJK JP',sans-serif;font-weight:500;letter-spacing:.03em;overflow:hidden}
 main{display:grid;grid-template-columns:minmax(0,1fr) clamp(300px,29vw,420px);height:100%;gap:3vw;padding:4vh 4vw}
 #g{width:100%;height:100%;display:block;min-height:0}.gl{min-width:0;min-height:0}
 aside{display:flex;flex-direction:column;min-height:0}
@@ -15,3 +15,5 @@ button{font:inherit;font-size:15px;margin:2.5vh auto 0;padding:10px 34px;border:
 @media(max-width:760px){body{overflow:auto}main{grid-template-columns:minmax(0,1fr);height:auto;gap:14px;padding:18px 20px 40px}.gl{height:min(84vw,42vh);order:1}h1{font-size:24px}#dir{margin-top:4px}#way{min-height:0}#now{min-height:96px;margin-top:12px}#d{width:170px;margin:10px auto 0}button{margin-top:14px}aside{order:2}#d{order:3}button{order:4}#msg{order:5}#now{order:6}}
 
 @media(max-height:760px) and (min-width:761px){h1{font-size:27px}#dir{font-size:22px;margin-top:14px}#way{line-height:1.7;margin-top:2px;min-height:0}#now{margin-top:12px;min-height:0}#pl{font-size:18px}#ti{font-size:12px;line-height:1.55;margin-top:0}#cr{margin-top:0}#ly{margin-top:8px;min-height:0;font-size:11px;line-height:1.6}#d{width:min(150px,25vh);flex:none}button{margin-top:12px;padding:7px 28px;flex:none}#msg{margin-top:4px}}
+#f{font-size:12px;padding:5px 16px;margin-top:10px;border-color:#bbb;flex:none}
+@media(max-height:760px) and (min-width:761px){#f{margin-top:7px;padding:4px 14px}#d{width:min(140px,23vh)}}

@@ -2,13 +2,13 @@
 
 向いた方角の音を聴きながら、大手町から地球を一周する音のデモです。
 
-https://jumpeikaneko.github.io/dokoiku/
+https://jumpeikaneko.github.io/dokoiku-web/
 
 ## 使い方
 
 1. 「座る」を押す
 2. 円をドラッグするか、←→キーで向きを変える。スマートフォンでは、体の向きに合わせて道すじが変わる
-3. 同じ向きにとどまると、雨、風、鳥の録音が重なる
+3. 同じ向きにとどまると、ときどき雨、風、鳥のどれかが重なる。「雨・風・鳥」のボタンで止められる
 
 音は archive.org から読み込むため、インターネットへの接続が必要です。一度聴いた音は、ブラウザに保存されます。
 
@@ -18,8 +18,8 @@ https://jumpeikaneko.github.io/dokoiku/
 |---|---|
 | `index.html` `style.css` | 画面 |
 | `main.js` | 音の再生、地球の描画、向きの操作 |
-| `route.js` | 向きから道すじを求め、通る録音を選ぶ |
-| `data/points.js` | 録音1,578か所の位置、題名、録音した人、利用条件 |
+| `route.js` | 向きから道すじを求め、環境音の録音を選ぶ |
+| `data/points.js` | 録音1,578か所の位置、題名、録音した人、利用条件。鳴らすのは、環境音と確かめた146本 |
 | `data/otemachi.js` | 大手町の録音 |
 | `data/land.js` | 陸地の形（Natural Earth） |
 | `lib/` | d3-geo、topojson-client（どちらも ISC ライセンス） |
